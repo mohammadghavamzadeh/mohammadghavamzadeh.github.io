@@ -19,7 +19,7 @@ author_profile: true
 &emsp; <span style="color:grey; font-size:0.95em;">**JMLR = 8, &nbsp; IEEE Trans. & Journals = 5, &nbsp; MLJ = 1, &nbsp; JAIR = 1, &nbsp; Automatica = 1, &nbsp; Foundation & Trends = 1**</span> <br/> &emsp; <span style="color:grey; font-size:0.95em;">**JAAMAS = 1**</span>
 
 ### **CONFERENCES**
-&emsp; <span style="color:grey; font-size:0.95em;">**ICML = 29, &nbsp; NeurIPS = 27, &nbsp; AISTATS = 14, &nbsp; IJCAI = 6, &nbsp; AAAI = 6, &nbsp; ICLR = 10, &nbsp; UAI = 3, &nbsp; AAMAS = 3**</span> <br/>
+&emsp; <span style="color:grey; font-size:0.95em;">**ICML = 29, &nbsp; NeurIPS = 30, &nbsp; AISTATS = 14, &nbsp; IJCAI = 6, &nbsp; AAAI = 6, &nbsp; ICLR = 10, &nbsp; UAI = 3, &nbsp; AAMAS = 3**</span> <br/>
 &emsp; <span style="color:grey; font-size:0.95em;">**ALT = 1, &nbsp; ACC = 2, &nbsp; CDC = 1**</span>
 
 ## **2026**
@@ -29,6 +29,10 @@ author_profile: true
 - <span style="font-size:0.9em;">Kavosh Asadi, Xingzi Xu, Julien Han, Ege Beyazit, Idan Pipano, Dominique Perrault-Joncas, Shoham Sabach, Mohammad Ghavamzadeh, & Karim Bouyarmane. “C2-DPO: Constrained Controlled Direct Preference Optimization”. <em>Transactions on Machine Learning Research (TMLR)</em>, 2025. &nbsp; [pdf](http://mohammadghavamzadeh.github.io/PUBLICATIONS/tmlr-C2-DPO.pdf)</span>
 
 ### &emsp; **Conference** 
+
+- <span style="font-size:0.9em;"> Rajeev Yasarla, Deepti Hegde, Hsin-Pai Cheng, Shizhong Han, Yunxiao Shi, Meysam Sadeghigooghari, Hanno Ackermann, Litian Liu, Pranav Desai, Fatih Porikli, Mohammad Ghavamzadeh & Hong Cai. “MAPLE: Latent Multi-Agent Play for End-to-End Autonomous Driving”. <em>Proceedings of the Fortieth Annual Conference on Advances in Neural Information Processing Systems</em> (NeurIPS-2026), 2026. &nbsp; [pdf](http://mohammadghavamzadeh.github.io/PUBLICATIONS/nips26-MAPLE.pdf)</span>
+
+- <span style="font-size:0.9em;"> Rajeev Yasarla, Deepti Hegde, Shizhong Han, Hsin-Pai Cheng, Yunxiao Shi, Meysam Sadeghigooghari, Shweta Mahajan, Apratim Bhattacharyya, Litian Liu, Risheek Garrepalli, Thomas Svantesson, Fatih Porikli, Mohammad Ghavamzadeh & Hong Cai. “Generative Scenario Rollouts for End-to-End Autonomous Driving”. <em>Proceedings of the Fortieth Annual Conference on Advances in Neural Information Processing Systems</em> (NeurIPS-2026), 2026. &nbsp; [pdf](http://mohammadghavamzadeh.github.io/PUBLICATIONS/nips26-GeRo.pdf)</span>
 
 - <span style="font-size:0.9em;"> Min Cheng, Fatemeh Doudi, Dileep Kalathil, Mohammad Ghavamzadeh, & Panganamala Kumar. “Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models”. <em>Proceedings of the Thirty-First International Conference on Learning Representations</em> (ICLR-2026), 2026. &nbsp; [pdf](http://mohammadghavamzadeh.github.io/PUBLICATIONS/iclr26-diff-blend.pdf)</span>
 
