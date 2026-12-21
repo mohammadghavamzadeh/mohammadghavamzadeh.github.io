@@ -34,21 +34,21 @@ redirect_from:
 
 ### **RECENT NEWS ...**
 
+### **2027**
+
+- <span style="font-size:0.9em;">Four papers on <em>"Micro-Turns for Efficient Context and State Management in Multi-Hop Retrieval Agents"</em>, <em>"Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications to Generative Online Reinforcement Learning"</em>, <em>"Directional-Clamp PPO"</em>, and <em>"REVES: REvision and VErification–Augmented Training for Test-Time Scaling"</em> got accepted at ICLR-2027.</span>
+
+- <span style="font-size:0.9em;">I will serve as a <em>senior area chair</em> at ICML-2027.</span>
+
 ### **2026**
 
-- <span style="font-size:0.9em;">Three papers on <em>"Generative Scenario Rollouts for End-to-End Autonomous Driving"</em>, <em>"MAPLE: Latent Multi-Agent Play for End-to-End Autonomous Driving"</em>, and <em>"Alleviating Hallucination with Training-Free Uncertainty-Guided Steering"</em> got accepted at NeurIPS-2026.</span>
+- <span style="font-size:0.9em;">A journal paper on <em>“C2-DPO: Constrained Controlled Direct Preference Optimization”</em> published at TMLR.</span>
 
-- <span style="font-size:0.9em;">Two papers on <em>"Nash Equilibrium Text: A Game-Theoretic Decoding Framework for Text Generation"</em> and <em>"Transformers as In-Context Samplers: From Closed-Form Diffusion to Estimation-Free Sampling"</em> got accepted at the Workshop on <em>"Dynamics at the Frontiers of Optimization, Sampling, and Games"</em> at NeurIPS-2026.</span>
-
-- <span style="font-size:0.9em;">Three papers on <em>"Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models"</em>, <em>"Beyond Binary Preferences: A Principled Framework for Reward Modeling with Ordinal Feedback"</em>, and <em>"Displacement-Resistant Extensions of DPO with Nonconvex f-Divergences"</em> got accepted at ICLR-2026.</span>
-
-- <span style="font-size:0.9em;">A paper on <em>"DISPO: Enhancing Training Efficiency and Stability in Reinforcement Learning for Large Language Model Mathematical Reasoning"</em> got accepted at AISTATS-2026.</span>
-
-- <span style="font-size:0.9em;">A paper on <em>"C2-DPO: Constrained Controlled Direct Preference Optimization"</em> got accepted at TMLR.</span>
+- <span style="font-size:0.9em;"> Eight conference papers published: <em>"Generative Scenario Rollouts for End-to-End Autonomous Driving"</em>, <em>"MAPLE: Latent Multi-Agent Play for End-to-End Autonomous Driving"</em>, and <em>"Alleviating Hallucination with Training-Free Uncertainty-Guided Steering"</em> at NeurIPS-2026, <em>"Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models"</em>, <em>"Beyond Binary Preferences: A Principled Framework for Reward Modeling with Ordinal Feedback"</em>, and <em>"Displacement-Resistant Extensions of DPO with Nonconvex f-Divergences"</em> at ICLR-2026, <em>"DISPO: Enhancing Training Efficiency and Stability in Reinforcement Learning for Large Language Model Mathematical Reasoning"</em> at AISTATS-2026, and <em>"Preference Optimization via Contrastive Divergence: Your Policy is Secretly an NLL Estimator"</em> at AAAI-2026.</span>
 
 - <span style="font-size:0.9em;">A paper on <em>"Preference Optimization via Contrastive Divergence: Your Policy is Secretly an NLL Estimator"</em> <span style="color:red">***got accepted for an oral presentation***</span> at AAAI-2026.</span>
 
-- <span style="font-size:0.9em;">I will serve as a <em>senior area chair</em> at ICML-2027.</span>
+- <span style="font-size:0.9em;">Two papers on <em>"Nash Equilibrium Text: A Game-Theoretic Decoding Framework for Text Generation"</em> and <em>"Transformers as In-Context Samplers: From Closed-Form Diffusion to Estimation-Free Sampling"</em> got accepted at the Workshop on <em>"Dynamics at the Frontiers of Optimization, Sampling, and Games"</em> at NeurIPS-2026.</span>
 
 - <span style="font-size:0.9em;">I served as a <em>senior area chair</em> at ICML-2026 and as an <em>area chair</em> at ICLR-2026.</span>
 
