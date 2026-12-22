@@ -19,8 +19,20 @@ author_profile: true
 &emsp; <span style="color:grey; font-size:0.95em;">**JMLR = 8, &nbsp; IEEE Trans. & Journals = 5, &nbsp; MLJ = 1, &nbsp; JAIR = 1, &nbsp; Automatica = 1, &nbsp; Foundation & Trends = 1**</span> <br/> &emsp; <span style="color:grey; font-size:0.95em;">**JAAMAS = 1**</span>
 
 ### **CONFERENCES**
-&emsp; <span style="color:grey; font-size:0.95em;">**ICML = 29, &nbsp; NeurIPS = 30, &nbsp; AISTATS = 14, &nbsp; IJCAI = 6, &nbsp; AAAI = 6, &nbsp; ICLR = 10, &nbsp; UAI = 3, &nbsp; AAMAS = 3**</span> <br/>
+&emsp; <span style="color:grey; font-size:0.95em;">**ICML = 29, &nbsp; NeurIPS = 30, &nbsp; AISTATS = 14, &nbsp; IJCAI = 6, &nbsp; AAAI = 6, &nbsp; ICLR = 14, &nbsp; UAI = 3, &nbsp; AAMAS = 3**</span> <br/>
 &emsp; <span style="color:grey; font-size:0.95em;">**ALT = 1, &nbsp; ACC = 2, &nbsp; CDC = 1**</span>
+
+## **2027**
+
+### &emsp; **Conference** 
+
+- <span style="font-size:0.9em;"> Vishnu Teja Kunde, Ahmad Rashid, Matthias Reisser, Michael Gimelfarb, Dileep Kalathil, & Mohammad Ghavamzadeh. “Micro-Turns for Efficient Context and State Management in Multi-Hop Retrieval Agents”. <em>Proceedings of the Thirty-Second International Conference on Learning Representations</em> (ICLR-2027), 2027.</span>
+
+- <span style="font-size:0.9em;"> Zeyang Li, Yunan Wang, Risheek Garrepalli, Mohammad Ghavamzadeh, & Navid Azizan. “Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications to Generative Online Reinforcement Learning”. <em>Proceedings of the Thirty-Second International Conference on Learning Representations</em> (ICLR-2027), 2027.</span>
+
+- <span style="font-size:0.9em;"> Gilad Karpel, Ruida Zhou, Shoham Sabach, & Mohammad Ghavamzadeh. “Directional-Clamp PPO”. <em>Proceedings of the Thirty-Second International Conference on Learning Representations</em> (ICLR-2027), 2027.</span>
+
+- <span style="font-size:0.9em;"> Yuanxin Liu, Ruida Zhou, Xinyan Zhao, Amr Sharaf, Hongzhou Lin, Arijit Biswas, Mohammad Ghavamzadeh, Zhaoran Wang, & Mingyi Hong. “REVES: REvision and VErification–Augmented Training for Test-Time Scaling”. <em>Proceedings of the Thirty-Second International Conference on Learning Representations</em> (ICLR-2027), 2027.</span>
 
 ## **2026**
 
@@ -47,6 +59,10 @@ author_profile: true
 - <span style="font-size:0.9em;"> Zhuotong Chen, Fang Liu, Jennifer Zhu, Jiayu Li, Yanjun Qi, Haozhu Wang, & Mohammad Ghavamzadeh. “Preference Optimization via Contrastive Divergence: Your Policy is Secretly an NLL Estimator”. <span style="color:red">***Accepted for Oral Presentation.***</span> <em>Proceedings of the Fortieth Conference on Artificial Intelligence</em> (AAAI-2026), 2026. &nbsp; [pdf](http://mohammadghavamzadeh.github.io/PUBLICATIONS/aaai26.pdf)</span>
 
 ### &emsp; **Workshop** 
+
+- <span style="font-size:0.9em;">Alireza Jafari, Arman Adibi, Mohammad Ghavamzadeh, & Hadi Daneshmand. “Nash Equilibrium Text: A Game-Theoretic Decoding Framework for Text Generation”. Workshop on <em>“Dynamics at the Frontiers of Optimization, Sampling, and Games", Fortieth Annual Conference on Advances in Neural Information Processing Systems</em> (NeurIPS-2026), 2026.</span>
+
+- <span style="font-size:0.9em;">Arman Adibi, Alireza Jafari, Mohammad Ghavamzadeh, & Hadi Daneshmand. “Transformers as In-Context Samplers: From Closed-Form Diffusion to Estimation-Free Sampling”. Workshop on <em>“Dynamics at the Frontiers of Optimization, Sampling, and Games", Fortieth Annual Conference on Advances in Neural Information Processing Systems</em> (NeurIPS-2026), 2026.</span>
 
 - <span style="font-size:0.9em;">Yuanxin Liu, Ruida Zhou, Xinyan Zhao, Amr Sharaf, Hongzhou Lin, Arijit Biswas, Mohammad Ghavamzadeh, Zhaoran Wang, & Mingyi Hong. “REVES: REvision and VErification–Augmented Training for Test-Time Scaling”. Workshop on <em>“Decision-Making from Offline Datasets to Online Adaptation: Black-Box Optimization to Reinforcement Learning", Forty-Third International Conference on Machine Learning</em> (ICML-2026), 2026. &nbsp; [pdf](https://arxiv.org/abs/2606.18910)</span>
 
